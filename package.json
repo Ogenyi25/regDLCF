@@ -9,10 +9,10 @@
   "scripts": {
     "backend": "nodemon server/index.js --exec babel-node",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "npm run clean && mkdir -p dist && babel server -s -D -d dist",
-    "start": "concurrently \"node dist/index.js\" \"cd client && npm run dev\"",
+    "build": "node init && npm run clean && mkdir -p dist && babel server -s -D -d dist",
+    "start": "node init && concurrently \"node dist/index.js\" \"cd client && npm run dev\"",
     "clean": "rimraf dist",
-    "dev": "concurrently \"nodemon server/index.js --exec babel-node\" \"cd client && npm run dev\""
+    "dev": "node init && concurrently \"nodemon server/index.js --exec babel-node\" \"cd client && npm run dev\""
   },
   "keywords": [
     "express",

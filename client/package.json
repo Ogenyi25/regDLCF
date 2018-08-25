@@ -2,9 +2,9 @@
   "name": "@coreui/coreui-free-react-admin-template",
   "version": "2.0.8",
   "description": "CoreUI React Open Source Bootstrap 4 Admin Template",
-  "author": "Łukasz Holeczek",
+  "author": "\u0141ukasz Holeczek",
   "homepage": "https://coreui.io",
-  "copyright": "Copyright 2018 creativeLabs Łukasz Holeczek",
+  "copyright": "Copyright 2018 creativeLabs \u0141ukasz Holeczek",
   "license": "MIT",
   "private": true,
   "repository": {
@@ -42,13 +42,13 @@
     "react-scripts": "^1.1.4"
   },
   "scripts": {
-    "build-css": "node-sass-chokidar --include-path ./node_modules ./src/scss -o ./src/scss",
+    "build-css": "node init && node-sass-chokidar --include-path ./node_modules ./src/scss -o ./src/scss",
     "watch-css": "npm run build-css && node-sass-chokidar --include-path ./node_modules ./src/scss -o ./src/scss --watch --recursive",
-    "start-js": "react-scripts start",
-    "start": "npm-run-all -p watch-css start-js",
-    "dev": "npm-run-all -p watch-css start-js",
-    "build-js": "react-scripts build",
-    "build": "npm-run-all build-css build-js",
+    "start-js": "node init && react-scripts start",
+    "start": "node init && npm-run-all -p watch-css start-js",
+    "dev": "node init && npm-run-all -p watch-css start-js",
+    "build-js": "node init && react-scripts build",
+    "build": "node init && npm-run-all build-css build-js",
     "test": "react-scripts test --env=jsdom",
     "eject": "react-scripts eject"
   },
